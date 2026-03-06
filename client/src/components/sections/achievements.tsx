@@ -1,4 +1,5 @@
-import { motion } from 'framer-motion';
+import { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { TiltCard } from '@/components/ui/tilt-card';
 import { Trophy, Medal, Star } from 'lucide-react';
 
@@ -24,9 +25,17 @@ const ACHIEVEMENTS = [
 ];
 
 export function Achievements() {
+  const containerRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start end", "end start"]
+  });
+
+  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
+
   return (
-    <section id="achievements" className="py-24 relative z-10">
-      <div className="max-w-7xl mx-auto px-6">
+    <section id="achievements" ref={containerRef} className="py-24 relative z-10">
+      <motion.div style={{ opacity }} className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -62,7 +71,7 @@ export function Achievements() {
             </motion.div>
           ))}
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 }

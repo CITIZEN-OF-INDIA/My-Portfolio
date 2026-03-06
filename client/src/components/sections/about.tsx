@@ -1,11 +1,21 @@
-import { motion } from 'framer-motion';
+import { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { TiltCard } from '@/components/ui/tilt-card';
 import { Code2, Terminal, Cpu } from 'lucide-react';
 
 export function About() {
+  const containerRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start end", "end start"]
+  });
+
+  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
+  const y = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [100, 0, 0, -100]);
+
   return (
-    <section id="about" className="py-24 relative z-10">
-      <div className="max-w-7xl mx-auto px-6">
+    <section id="about" ref={containerRef} className="py-24 relative z-10">
+      <motion.div style={{ opacity, y }} className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -69,7 +79,7 @@ export function About() {
             ))}
           </motion.div>
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 }

@@ -1,12 +1,22 @@
-import { motion } from 'framer-motion';
+import { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { TiltCard } from '@/components/ui/tilt-card';
 import { Button } from '@/components/ui/button';
 import { Mail, ArrowRight } from 'lucide-react';
 
 export function Contact() {
+  const containerRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start end", "end end"]
+  });
+
+  const scale = useTransform(scrollYProgress, [0, 1], [0.8, 1]);
+  const opacity = useTransform(scrollYProgress, [0, 0.5], [0, 1]);
+
   return (
-    <section id="contact" className="py-32 relative z-10">
-      <div className="max-w-4xl mx-auto px-6 text-center">
+    <section id="contact" ref={containerRef} className="py-32 relative z-10">
+      <motion.div style={{ scale, opacity }} className="max-w-4xl mx-auto px-6 text-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
@@ -39,7 +49,7 @@ export function Contact() {
             </Button>
           </TiltCard>
         </motion.div>
-      </div>
+      </motion.div>
     </section>
   );
 }

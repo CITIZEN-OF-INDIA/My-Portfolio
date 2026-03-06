@@ -51,6 +51,8 @@ export function TiltCard({ children, className = '', glowColor = 'var(--primary)
       style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
+      whileHover={{ scale: 1.02 }}
+      whileTap={{ scale: 0.98 }}
       className={`relative rounded-3xl glass-panel group ${className}`}
     >
       {/* Interactive Glow effect that follows mouse */}
