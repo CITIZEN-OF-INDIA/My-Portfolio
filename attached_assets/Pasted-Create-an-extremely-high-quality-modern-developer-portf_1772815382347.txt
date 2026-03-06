@@ -1,0 +1,309 @@
+Create an extremely high-quality modern developer portfolio website.
+
+IMPORTANT:
+This project must be FRONTEND ONLY.
+Do NOT create any backend, database, API routes, authentication, or server-side logic.
+
+The goal is to create a world-class developer portfolio that could impress recruiters from top tech companies like Google, Microsoft, Apple, or high-end startups.
+
+TECH STACK
+
+Use only frontend technologies:
+
+Next.js (latest version)
+React
+Three.js or React Three Fiber for 3D graphics
+Framer Motion for smooth animations
+Tailwind CSS for styling
+GSAP for scroll-based animations (optional)
+
+The website must be:
+
+Fully responsive
+Mobile-first design
+Smooth animations
+Highly optimized
+Fast loading
+
+All 3D animations must be lightweight and run smoothly on mobile devices.
+
+--------------------------------------------------
+
+DESIGN STYLE
+
+Create a premium futuristic developer portfolio similar to high-end Awwwards websites.
+
+Design characteristics:
+
+Dark theme
+Neon gradient accents
+Glassmorphism UI
+Floating particles or star background
+Smooth scrolling transitions
+3D interactive elements
+Clean typography
+Minimal but powerful layout
+
+The website should feel like a premium tech product landing page.
+
+--------------------------------------------------
+
+HERO SECTION
+
+Fullscreen animated hero section.
+
+Display:
+
+Name:
+Ritvik Arora
+
+Title:
+Full Stack Developer | Computer Science Student
+
+Subtitle:
+Building scalable systems, real-time applications, and developer tools.
+
+Features:
+
+3D animated scene (floating tech icons or rotating globe)
+Parallax mouse interaction
+Smooth entrance animation
+Typing text animation
+
+Buttons:
+
+View Projects
+Download Resume
+GitHub
+LinkedIn
+
+Links:
+
+GitHub:
+https://github.com/CITIZEN-OF-INDIA
+
+LinkedIn:
+https://www.linkedin.com/in/ritvik-arora-a94913361
+
+--------------------------------------------------
+
+ABOUT SECTION
+
+Create a modern animated card layout.
+
+Text:
+
+Second-year Computer Science student with strong experience in full-stack development and the JavaScript ecosystem.
+
+Passionate about building scalable systems, real-time applications, and productivity tools.
+
+Active contributor to developer communities and experienced in working with modern web technologies.
+
+Add subtle animations when the section enters the viewport.
+
+--------------------------------------------------
+
+TECH STACK SECTION
+
+Create visually appealing animated skill cards grouped by category.
+
+Languages
+C
+C++
+Java
+Kotlin
+Python
+TypeScript
+
+Frontend
+React
+JavaScript
+CSS
+UI/UX (Figma)
+Vite
+
+Backend Knowledge
+Node.js
+Express.js
+REST APIs
+
+Databases
+MongoDB
+Mongoose
+
+Tools
+Electron.js
+Git
+Android Studio
+VS Code
+WordPress
+
+Core Concepts
+Data Structures
+Algorithms
+Object Oriented Programming
+
+Each card should:
+
+Glow on hover
+Tilt slightly in 3D
+Animate when scrolling into view.
+
+--------------------------------------------------
+
+PROJECTS SECTION (VERY IMPORTANT)
+
+Create premium interactive project cards.
+
+Each card should include:
+
+3D hover tilt
+Smooth animations
+Project description
+Technology tags
+Buttons for GitHub and Demo
+
+Project 1
+
+GPT 5.0 – Offline-First Real-Time Chat Application
+
+Description:
+
+A scalable real-time chat platform built using React, TypeScript, Node.js, and Socket.IO supporting web, desktop, and Android platforms.
+
+Features:
+
+Real-time messaging
+IndexedDB offline storage
+Automatic synchronization
+JWT authentication
+Electron desktop version
+
+--------------------------------------------------
+
+Project 2
+
+App Blocker – Android Productivity Application
+
+Description:
+
+A native Android productivity app built using Kotlin that blocks distracting apps using usage access APIs and system overlay permissions.
+
+Features:
+
+Foreground app detection
+Animated blocking overlay
+Optimized background monitoring
+Cross-device compatibility
+
+--------------------------------------------------
+
+EXPERIENCE SECTION
+
+Create a professional animated timeline.
+
+Google Developer Group on Campus
+
+Technical Member
+
+Highlights:
+
+Automated hackathon scoring workflows
+Contributed to PRAXIS 2.0 hackathon simulation
+Helped manage registrations for 200+ teams
+
+--------------------------------------------------
+
+ACHIEVEMENTS SECTION
+
+Display achievements as animated glowing badges.
+
+Rank 124 – TES-53 (Indian Army)
+2nd Position – State-Level Mental Mathematics
+8th Rank – CET Delhi
+
+--------------------------------------------------
+
+CONTACT SECTION
+
+Create a modern animated contact section.
+
+Include clickable icons.
+
+Email:
+citizen.of.india.18260607@gmail.com
+
+GitHub:
+https://github.com/CITIZEN-OF-INDIA
+
+LinkedIn:
+https://www.linkedin.com/in/ritvik-arora-a94913361
+
+Use animated hover effects and smooth transitions.
+
+--------------------------------------------------
+
+FOOTER
+
+Minimal modern footer.
+
+Include:
+
+Name
+Social icons
+Smooth hover animations
+Back to top button
+
+--------------------------------------------------
+
+EXTRA FEATURES
+
+Add advanced UI/UX features:
+
+Smooth scrolling
+Scroll-triggered animations
+Custom animated cursor
+Floating particles background
+Lazy loading images
+Responsive hamburger navigation
+Smooth section transitions
+
+--------------------------------------------------
+
+PERFORMANCE
+
+Ensure:
+
+Fast loading
+Optimized images
+Efficient Three.js rendering
+Mobile smoothness
+Minimal layout shift
+
+--------------------------------------------------
+
+PROJECT STRUCTURE
+
+Generate a clean professional folder structure:
+
+/components
+/sections
+/hooks
+/utils
+/styles
+/public
+
+--------------------------------------------------
+
+RUN INSTRUCTIONS
+
+Provide instructions:
+
+npm install
+npm run dev
+
+--------------------------------------------------
+
+IMPORTANT FINAL GOAL
+
+The portfolio should look like a premium, visually stunning developer portfolio that stands out to recruiters from companies like Google, Microsoft, and top startups.
