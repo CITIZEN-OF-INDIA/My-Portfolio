@@ -95,11 +95,6 @@ export function Projects() {
                   </div>
 
                   <div className="flex items-center gap-4">
-                    <Button variant="outline" className="glass-panel border-white/20 hover:bg-white/10 transition-colors" asChild>
-                      <a href={project.live} target="_blank" rel="noreferrer">
-                        <ExternalLink size={16} className="mr-2" /> Live Demo
-                      </a>
-                    </Button>
                     <Button variant="ghost" size="icon" className="glass-panel hover:bg-white/10" asChild>
                       <a href={project.github} target="_blank" rel="noreferrer">
                         <Github size={20} />

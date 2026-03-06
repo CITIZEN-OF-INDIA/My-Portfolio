@@ -148,16 +148,6 @@ export function Hero() {
             >
               View Projects
             </Button>
-            
-            <Button 
-              size="lg" 
-              variant="outline"
-              className="glass-panel hover:bg-white/10 rounded-full px-8 h-14 text-base font-semibold transition-all hover:scale-105 active:scale-95 gap-2"
-              onClick={() => window.open('#', '_blank')}
-            >
-              <FileText size={18} />
-              Resume
-            </Button>
 
             <div className="flex gap-3 ml-2">
               <Button size="icon" variant="ghost" className="rounded-full h-14 w-14 glass-panel hover:bg-white/10 hover:text-accent hover:scale-110 active:scale-90 transition-all" asChild>
