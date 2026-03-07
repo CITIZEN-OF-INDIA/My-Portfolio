@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="https://ritvik-arora.vercel.app/"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Website-blue?style=for-the-badge"></a>
-  <a href="https://github.com/CITIZEN-OF-INDIA"><img src="https://img.shields.io/github/followers/CITIZEN-OF-INDIA?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/ritvik-arora-a94913361"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
 </p>
 
