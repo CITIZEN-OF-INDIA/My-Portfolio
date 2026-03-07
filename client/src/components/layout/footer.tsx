@@ -19,9 +19,9 @@ export function Footer() {
 
         <div className="flex gap-4">
           {[
-            { icon: Github, href: 'https://github.com/' },
-            { icon: Linkedin, href: 'https://linkedin.com/' },
-            { icon: Mail, href: 'mailto:contact@ritvikarora.com' }
+            { icon: Github, href: 'https://github.com/CITIZEN-OF-INDIA' },
+            { icon: Linkedin, href: 'https://www.linkedin.com/in/ritvik-arora-a94913361' },
+            { icon: Mail, href: 'mailto:citizen.of.india.18260607@gmail.com' }
           ].map((social, i) => (
             <motion.a
               key={i}

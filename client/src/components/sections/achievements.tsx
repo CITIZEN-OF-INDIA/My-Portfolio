@@ -4,12 +4,7 @@ import { TiltCard } from '@/components/ui/tilt-card';
 import { Trophy, Medal, Star } from 'lucide-react';
 
 const ACHIEVEMENTS = [
-  {
-    icon: Trophy,
-    title: "Rank 124 - TES-53",
-    desc: "Secured All India Rank 124 in the highly competitive Technical Entry Scheme, demonstrating strong analytical and technical aptitude.",
-    color: "var(--primary)"
-  },
+  
   {
     icon: Star,
     title: "2nd in Mental Math",
@@ -21,7 +16,13 @@ const ACHIEVEMENTS = [
     title: "8th Rank CET Delhi",
     desc: "Achieved an outstanding 8th rank in the Common Entrance Test Delhi among thousands of competitive candidates.",
     color: "var(--destructive)"
-  }
+  },
+  {
+    icon: Trophy,
+    title: "Rank 124 - TES-53",
+    desc: "Secured All India Rank 124 in the highly competitive Technical Entry Scheme, demonstrating strong analytical skills and leadership.",
+    color: "var(--primary)"
+  },
 ];
 
 export function Achievements() {

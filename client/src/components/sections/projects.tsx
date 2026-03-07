@@ -24,7 +24,7 @@ const PROJECTS = [
     live: "#",
     icon: Smartphone,
     /* projects analytics phone interface */
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80"
+    image: vector-cartoon-3d-online-banking-600nw-2632568917.webp
   }
 ];
 
