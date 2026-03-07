@@ -101,15 +101,7 @@ A Kotlin-based Android application that blocks distracting apps.
 
 ---
 
-# 📊 GitHub Stats
 
-<p align="center">
-
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=CITIZEN-OF-INDIA&theme=tokyonight">
-
-</p>
 
 ---
 
