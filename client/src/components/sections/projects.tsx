@@ -4,7 +4,7 @@ import { TiltCard } from '@/components/ui/tilt-card';
 import { Github, ExternalLink, Activity, Smartphone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import appScreenshot from './app-screenshot.png';
-import appBlockerScreenshot from './vector_cartoon_online_banking.webp';
+import vector from './vector.png';
 
 const PROJECTS = [
   {
@@ -25,7 +25,7 @@ const PROJECTS = [
     live: "#",
     icon: Smartphone,
     /* projects analytics phone interface */
-    image: appBlockerScreenshot
+    image: vector
   }
 ];
 
