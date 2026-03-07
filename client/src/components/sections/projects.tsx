@@ -3,23 +3,24 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { TiltCard } from '@/components/ui/tilt-card';
 import { Github, ExternalLink, Activity, Smartphone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import appScreenshot from './app-screenshot.png';
 
 const PROJECTS = [
   {
     title: "GPT 5.0 - Offline Chat App",
     description: "An advanced offline-first real-time chat application. Built with complex local state synchronization, seamless conflict resolution, and beautiful UI to ensure users can communicate effectively even without an active internet connection.",
-    tech: ["React", "TypeScript", "WebSockets", "IndexedDB", "Tailwind CSS"],
-    github: "#",
+    tech: ["React", "TypeScript", "WebSockets", "IndexedDB", "MongoDB"],
+    github: "https://github.com/CITIZEN-OF-INDIA/GPT-5.O-The-Chat-Application",
     live: "#",
     icon: Activity,
     /* projects chat app screen interface */
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80"
+    image: appScreenshot
   },
   {
     title: "App Blocker - Android",
     description: "A comprehensive productivity application for Android designed to minimize digital distractions. Features strict lock modes, deep OS integration, usage analytics, and a polished native interface to boost focus.",
-    tech: ["Java", "Android SDK", "Room Database", "Material Design"],
-    github: "#",
+    tech: ["Kotlin", "Android SDK", "Room Database", "Material Design"],
+    github: "https://github.com/CITIZEN-OF-INDIA/App-Blocker",
     live: "#",
     icon: Smartphone,
     /* projects analytics phone interface */
